@@ -9,7 +9,7 @@
 
 ## 1. Chuẩn bị nội dung
 
--   [ ] Chốt tên hiển thị: **Web Basic 04**.
+-   [ ] Chốt tên hiển thị: **Web Basic JSB04**.
 -   [ ] Viết đoạn giới thiệu ngắn về lớp học.
 -   [ ] Viết phần giới thiệu MindX và liên kết đến website chính thức.
 -   [ ] Chốt mục tiêu học tập của lớp.

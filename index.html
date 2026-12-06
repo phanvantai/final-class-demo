@@ -1,67 +1,320 @@
 <!doctype html>
-<html>
+<html lang="vi">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Lớp Web Basic 04</title>
-    <link rel="stylesheet" href="style.css" />
+    <meta
+      name="description"
+      content="Trang giới thiệu lớp VY-JSB04-HB — lớp Lập trình Web Basic tại MindX: thành viên, hành trình học, tin tức lớp và sản phẩm cuối khóa."
+    />
+    <title>VY-JSB04-HB · Lớp Lập trình Web Basic</title>
+    <link rel="stylesheet" href="style.css?v=3" />
   </head>
 
   <body>
-    <header>
-      <h1>Lớp VY-JSB04</h1>
-      <nav class="navbar">
+    <!-- ============ HEADER ============ -->
+    <header class="site-header">
+      <a class="logo" href="index.html">
+        <span class="logo-badge">JSB</span>
+        <span class="logo-text">VY-JSB04-HB <small>Web Basic · MindX</small></span>
+      </a>
+
+      <!-- Nút menu cho điện thoại: thuần CSS, không cần JavaScript -->
+      <input
+        type="checkbox"
+        id="navToggle"
+        class="nav-checkbox"
+        aria-controls="primary-navigation"
+      />
+      <label
+        for="navToggle"
+        class="nav-toggle"
+        aria-label="Mở hoặc đóng menu điều hướng"
+      >
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="navbar" id="primary-navigation" aria-label="Điều hướng chính">
         <ul>
-          <li><a href="#tongquang">Giới thiệu</a></li>
-          <li><a href="#thanh-vien">Thành viên</a></li>
+          <li><a href="index.html" class="active">Trang chủ</a></li>
+          <li><a href="#gioi-thieu">Giới thiệu</a></li>
+          <li class="has-dropdown">
+            <a href="#thanh-vien">Thành viên ▾</a>
+            <ul class="dropdown">
+              <li><a href="#tv-anh-quan">Nguyễn Trần Anh Quân</a></li>
+              <li><a href="#tv-gia-bao">Hà Gia Bảo</a></li>
+              <li><a href="#tv-ki-phong">Phí Kì Phong</a></li>
+              <li><a href="#tv-dang-an">Đỗ Đăng An</a></li>
+            </ul>
+          </li>
+          <li class="has-dropdown">
+            <a href="#tin-tuc">Tin của lớp ▾</a>
+            <ul class="dropdown">
+              <li><a href="#cat-thong-bao">Thông báo</a></li>
+              <li><a href="#cat-kien-thuc">Kiến thức web</a></li>
+              <li><a href="#cat-san-pham">Sản phẩm</a></li>
+            </ul>
+          </li>
+          <li><a href="#tieu-chi">Tiêu chí chấm</a></li>
           <li><a href="#san-pham">Sản phẩm</a></li>
         </ul>
       </nav>
     </header>
 
     <main>
-      <p>
-        Xin chào các bạn, đây là trang web demo của lớp VY-JSB04. Chúng tôi sẽ
-        giới thiệu về lớp học, các thành viên và sản phẩm của chúng tôi.
-      </p>
-      <p>
-        Xin chào các bạn, đây là trang web demo của lớp VY-JSB04. Chúng tôi sẽ
-        giới thiệu về lớp học, các thành viên và sản phẩm của chúng tôi.
-      </p>
-      <p>
-        Xin chào các bạn, đây là trang web demo của lớp VY-JSB04. Chúng tôi sẽ
-        giới thiệu về lớp học, các thành viên và sản phẩm của chúng tôi.
-      </p>
-      <p>
-        Xin chào các bạn, đây là trang web demo của lớp VY-JSB04. Chúng tôi sẽ
-        giới thiệu về lớp học, các thành viên và sản phẩm của chúng tôi.
-      </p>
-      <p>
-        Xin chào các bạn, đây là trang web demo của lớp VY-JSB04. Chúng tôi sẽ
-        giới thiệu về lớp học, các thành viên và sản phẩm của chúng tôi.
-      </p>
-      <p>
-        Xin chào các bạn, đây là trang web demo của lớp VY-JSB04. Chúng tôi sẽ
-        giới thiệu về lớp học, các thành viên và sản phẩm của chúng tôi.
-      </p>
-      <p>
-        Xin chào các bạn, đây là trang web demo của lớp VY-JSB04. Chúng tôi sẽ
-        giới thiệu về lớp học, các thành viên và sản phẩm của chúng tôi.
-      </p>
-      <p>
-        Xin chào các bạn, đây là trang web demo của lớp VY-JSB04. Chúng tôi sẽ
-        giới thiệu về lớp học, các thành viên và sản phẩm của chúng tôi.
-      </p>
-      <p>
-        Xin chào các bạn, đây là trang web demo của lớp VY-JSB04. Chúng tôi sẽ
-        giới thiệu về lớp học, các thành viên và sản phẩm của chúng tôi.
-      </p>
-      <p>
-        Xin chào các bạn, đây là trang web demo của lớp VY-JSB04. Chúng tôi sẽ
-        giới thiệu về lớp học, các thành viên và sản phẩm của chúng tôi.
-      </p>
+      <!-- ============ HERO ============ -->
+      <section class="hero">
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <p class="hero-kicker">MindX <span>·</span> Lập trình Web Basic</p>
+            <h1>Lớp <span>VY-JSB04-HB</span></h1>
+            <p class="hero-slogan">
+              4 bạn trẻ — 4 website: từ con số 0 tới sản phẩm đầu tay của chính mình.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#thanh-vien">Gặp 4 thành viên <span aria-hidden="true">→</span></a>
+              <a class="btn btn-ghost" href="#san-pham">Xem sản phẩm thật</a>
+            </div>
+            <dl class="hero-stats">
+              <div><dt>04</dt><dd>học viên</dd></div>
+              <div><dt>04</dt><dd>website thật</dd></div>
+              <div><dt>5.0</dt><dd>điểm rubric</dd></div>
+            </dl>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="hero-orbit orbit-one"></div>
+            <div class="hero-orbit orbit-two"></div>
+            <div class="code-window">
+              <div class="code-window-bar">
+                <span></span><span></span><span></span>
+                <small>website-dau-tay.html</small>
+              </div>
+              <div class="code-lines">
+                <p><i>01</i><span class="code-tag">&lt;html&gt;</span></p>
+                <p><i>02</i><span class="code-indent code-tag">&lt;h1&gt;</span>Ý tưởng của mình<span class="code-tag">&lt;/h1&gt;</span></p>
+                <p><i>03</i><span class="code-indent code-keyword">body</span> {</p>
+                <p><i>04</i><span class="code-indent code-property">  color:</span> <b>#7c5ce0</b>;</p>
+                <p><i>05</i><span class="code-indent code-property">  sáng_tạo:</span> <b>100%</b>;</p>
+                <p><i>06</i>}</p>
+                <p><i>07</i><span class="code-tag">&lt;/html&gt;</span></p>
+              </div>
+              <div class="code-window-footer"><span></span> Bắt đầu từ một dòng code</div>
+            </div>
+            <div class="art-sticker sticker-top">✨</div>
+            <div class="art-sticker sticker-bottom">&lt;/&gt;</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ GIỚI THIỆU ============ -->
+      <section class="section" id="gioi-thieu">
+        <h2>Lớp học này là gì?</h2>
+        <p class="lead">
+          VY-JSB04-HB là lớp <strong>Lập trình Web Basic</strong>: học cách xây dựng
+          một trang web hoàn chỉnh bằng HTML, CSS và JavaScript — rồi tự tay làm
+          một sản phẩm cuối khóa có giá trị thật và thuyết trình trước lớp.
+        </p>
+        <div class="cards-3">
+          <article class="card">
+            <div class="card-icon">🌐</div>
+            <h3>Học tại MindX</h3>
+            <p>
+              Lớp học thuộc hệ thống MindX Technology School — học lập trình qua
+              dự án thật, sản phẩm thật.
+              <a href="https://mindx.vn" target="_blank" rel="noopener">mindx.vn ↗</a>
+            </p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🧭</div>
+            <h3>Hành trình</h3>
+            <p>
+              Đi từ làm quen máy tính → dựng giao diện → thêm màu sắc, bố cục →
+              thuyết trình sản phẩm của chính mình.
+            </p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🎯</div>
+            <h3>Minh chứng</h3>
+            <p>
+              Cuối khóa, mỗi bạn có 1 website chạy thật trên mạng — bấm vào mục
+              <a href="#san-pham">Sản phẩm</a> là xem được ngay.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ 3 VIÊN GẠCH ============ -->
+      <section class="section section-alt" id="muc-tieu">
+        <div class="wrap">
+          <h2>3 viên gạch của Web Basic</h2>
+          <div class="cards-3">
+            <article class="card">
+              <div class="card-icon">🧱</div>
+              <h3>HTML — khung nhà</h3>
+              <p>Dựng header – body – footer cho mọi trang, viết nội dung có cấu trúc.</p>
+            </article>
+            <article class="card">
+              <div class="card-icon">🎨</div>
+              <h3>CSS — sơn &amp; nội thất</h3>
+              <p>Bố cục responsive đa thiết bị, màu RGB/Hex hài hòa, hiệu ứng hover.</p>
+            </article>
+            <article class="card">
+              <div class="card-icon">⚙️</div>
+              <h3>JS — điện nước</h3>
+              <p>Thêm tương tác cho trang web ở chặng tiếp theo của khóa học.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ THÀNH VIÊN ============ -->
+      <section class="section" id="thanh-vien">
+        <h2>4 thành viên của lớp</h2>
+        <p class="lead">Mỗi người một website — cùng một đích đến.</p>
+        <div class="members">
+          <article class="member" id="tv-anh-quan">
+            <div class="avatar">Q</div>
+            <h3>Nguyễn Trần Anh Quân</h3>
+            <p class="role">📰 Người làm báo học đường</p>
+            <p>Nhanh nhẹn, tự học tốt. Website: cổng thông tin Trường THPT Quang Hà — tin tức, văn bản, tra cứu điểm.</p>
+            <p><a href="https://tranquan16.github.io/trunghocphothongquangha" target="_blank" rel="noopener">Xem website ↗</a></p>
+          </article>
+          <article class="member" id="tv-gia-bao">
+            <div class="avatar">B</div>
+            <h3>Hà Gia Bảo</h3>
+            <p class="role">⚽ Ông bầu sân cỏ</p>
+            <p>Bắt đầu gần như từ con số 0 và tiến bộ vượt bậc. Website: đội bóng FC Legends — đội hình, lịch thi đấu.</p>
+            <p><a href="https://baohah624-max.github.io/doibong1" target="_blank" rel="noopener">Xem website ↗</a></p>
+          </article>
+          <article class="member" id="tv-ki-phong">
+            <div class="avatar">P</div>
+            <h3>Phí Kì Phong</h3>
+            <p class="role">🎵 DJ của lớp</p>
+            <p>Website MusicHub: lịch sử âm nhạc, trắc nghiệm gu nghe nhạc, đàn synth chơi ngay trên trình duyệt.</p>
+            <p><a href="https://1d4fc4d.github.io/music-62.5" target="_blank" rel="noopener">Xem website ↗</a></p>
+          </article>
+          <article class="member" id="tv-dang-an">
+            <div class="avatar">A</div>
+            <h3>Đỗ Đăng An</h3>
+            <p class="role">📜 Nhà sử học</p>
+            <p>Website Biên niên sử Nga: từ Cách mạng tháng Mười tới nước Nga hiện đại, dòng thời gian tương tác.</p>
+            <p><a href="https://hs20240158-glitch.github.io/web-basic-history-of-russia-" target="_blank" rel="noopener">Xem website ↗</a></p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ TIN CỦA LỚP ============ -->
+      <section class="section section-alt" id="tin-tuc">
+        <div class="wrap">
+          <h2>Tin của lớp</h2>
+          <p class="lead">Góc “tờ báo lớp học”: tin tức được xếp theo từng thể loại.</p>
+
+          <h3 id="cat-thong-bao">📢 Thông báo</h3>
+          <div class="news-grid">
+            <article class="news-card">
+              <h3>Chào mừng đến với VY-JSB04-HB!</h3>
+              <p>Lớp Web Basic chính thức khởi động: 4 thành viên, 1 mục tiêu — website đầu tay.</p>
+            </article>
+            <article class="news-card">
+              <h3>Lịch học &amp; cách nộp bài</h3>
+              <p>Đi học đúng giờ, đặt tên file gọn gàng, nộp bài kèm ảnh chụp màn hình.</p>
+            </article>
+          </div>
+
+          <h3 id="cat-kien-thuc">💡 Kiến thức web</h3>
+          <div class="news-grid">
+            <article class="news-card">
+              <h3>HTML là khung nhà của website</h3>
+              <p>Header – body – footer: mọi webpage đều có đủ 3 phần này.</p>
+            </article>
+            <article class="news-card">
+              <h3>Màu Hex/RGB và hiệu ứng hover</h3>
+              <p>Pastel tím – vàng: đẹp, dễ đọc, đúng rubric “màu sắc đẹp mắt”.</p>
+            </article>
+          </div>
+
+          <h3 id="cat-san-pham">🛠️ Sản phẩm</h3>
+          <div class="news-grid">
+            <article class="news-card">
+              <h3>Nhật ký làm sản phẩm: từ ý tưởng tới demo</h3>
+              <p>Mỗi sản phẩm cuối khóa đều trải qua 5 bước: ý tưởng → bố cục → code → kiểm thử → thuyết trình.</p>
+            </article>
+            <article class="news-card">
+              <h3>Thế nào là một website có giá trị thật?</h3>
+              <p>Truyền tải thông tin đúng đắn, có ý nghĩa trong đời sống — như 4 website của lớp ở mục bên dưới.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ TIÊU CHÍ 5.0 ============ -->
+      <section class="section" id="tieu-chi">
+        <h2>Rubric 5.0 — “luật chơi” của sản phẩm cuối khóa</h2>
+        <p class="lead">5 nhóm năng lực, cộng lại vừa tròn 5 điểm.</p>
+        <div class="rubric">
+          <article class="card">
+            <h3>🧠 Tư duy máy tính &amp; thuật toán <span>1.5</span></h3>
+            <p>Đủ 3 phần header – body – footer · responsive · bố cục theo thể loại · hiệu ứng · navigation · trang chi tiết.</p>
+          </article>
+          <article class="card">
+            <h3>🎨 Tư duy sáng tạo <span>1.0</span></h3>
+            <p>Ý tưởng hợp lứa tuổi, nội dung tự làm, màu pastel + icon, website có giá trị thật.</p>
+          </article>
+          <article class="card">
+            <h3>🤝 Giao tiếp &amp; hợp tác <span>0.5</span></h3>
+            <p>Trình bày mạch lạc, tương tác với bạn, cầu thị khi nhận góp ý từ ban giám khảo.</p>
+          </article>
+          <article class="card">
+            <h3>🧩 Giải quyết vấn đề <span>1.0</span></h3>
+            <p>Chủ đề có ý nghĩa, nội dung được phân loại tối ưu, quản lý file gọn gàng.</p>
+          </article>
+          <article class="card">
+            <h3>💻 Kỹ năng dùng máy tính <span>1.0</span></h3>
+            <p>Slide hiệu ứng không lỗi · slide mô tả đúng dự án · ít nhất 1 tính năng AI hỗ trợ.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ SẢN PHẨM ============ -->
+      <section class="section section-alt" id="san-pham">
+        <div class="wrap">
+          <h2>Sản phẩm cuối khóa — xem bản thật</h2>
+          <p class="lead">4 website do chính 4 bạn code, đang chạy thật trên mạng. Bấm vào để xem.</p>
+          <div class="news-grid">
+            <article class="news-card">
+              <h3>🏫 Trường THPT Quang Hà</h3>
+              <p><strong>Nguyễn Trần Anh Quân</strong> — cổng thông tin trường: tin tức, công văn &amp; quy định, tra cứu điểm, liên hệ.</p>
+              <p><a href="https://tranquan16.github.io/trunghocphothongquangha" target="_blank" rel="noopener">Xem website ↗</a></p>
+            </article>
+            <article class="news-card">
+              <h3>⚽ FC Legends</h3>
+              <p><strong>Hà Gia Bảo</strong> — website đội bóng: giới thiệu, đội hình cầu thủ, lịch thi đấu dạng bảng.</p>
+              <p><a href="https://baohah624-max.github.io/doibong1" target="_blank" rel="noopener">Xem website ↗</a></p>
+            </article>
+            <article class="news-card">
+              <h3>🎵 MusicHub</h3>
+              <p><strong>Phí Kì Phong</strong> — thế giới âm nhạc: lịch sử &amp; hiện đại hóa, trắc nghiệm gu nhạc, đàn synth trên trình duyệt.</p>
+              <p><a href="https://1d4fc4d.github.io/music-62.5" target="_blank" rel="noopener">Xem website ↗</a></p>
+            </article>
+            <article class="news-card">
+              <h3>📜 Biên niên sử Nga</h3>
+              <p><strong>Đỗ Đăng An</strong> — từ Cách mạng tháng Mười tới nước Nga hiện đại: dòng thời gian tương tác, mốc sự kiện chi tiết.</p>
+              <p><a href="https://hs20240158-glitch.github.io/web-basic-history-of-russia-" target="_blank" rel="noopener">Xem website ↗</a></p>
+            </article>
+          </div>
+        </div>
+      </section>
     </main>
 
-    <footer>footer</footer>
+    <!-- ============ FOOTER ============ -->
+    <footer class="site-footer">
+      <p><strong>VY-JSB04-HB</strong> · Lớp Lập trình Web Basic — “Cùng nhau kiến tạo tương lai”.</p>
+      <p class="footer-links">
+        <a href="index.html">Trang chủ</a> ·
+        <a href="#thanh-vien">Thành viên</a> ·
+        <a href="#san-pham">Sản phẩm</a> ·
+        <a href="https://mindx.vn" target="_blank" rel="noopener">MindX ↗</a>
+      </p>
+    </footer>
   </body>
 </html>
